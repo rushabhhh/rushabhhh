@@ -47,7 +47,7 @@
 <img height="300" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZXdtNG5jM2pyNWw4cnU3bnhjbHEzczI2c2Y1OHE1NHlzenRraDA0NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coding Animation" />
 
 <a href="https://open.spotify.com/user/31v37x3ghp4m2njlicsegrhdbuzi" target="_blank">
-  <img width="500" src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31v37x3ghp4m2njlicsegrhdbuzi&theme=spotify&width=530&count=4&unique=true" alt="Spotify Recently Played" />
+  <img width="400" src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31v37x3ghp4m2njlicsegrhdbuzi&theme=spotify&width=530&count=4&unique=true" alt="Spotify Recently Played" />
 </a>
 
   </div>
